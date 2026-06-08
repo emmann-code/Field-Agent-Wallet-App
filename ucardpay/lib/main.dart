@@ -6,7 +6,7 @@ import 'package:ucardpay/config/app/app.dart';
 
 void main() {
   if (kDebugMode) {
-    debugPrint('[APP] Application started');
+    debugPrint('[APP]- Application started');
   }
   runApp(
     DevicePreview(
